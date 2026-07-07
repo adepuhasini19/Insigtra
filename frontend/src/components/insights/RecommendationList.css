@@ -1,0 +1,138 @@
+.reco-panel { }
+
+.reco-heading {
+  font-family: var(--sans);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+
+.reco-list { display: flex; flex-direction: column; gap: 4px; }
+
+.reco-item {
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  transition: background 0.18s, border-color 0.18s;
+  overflow: hidden;
+}
+
+.reco-item:hover { background: var(--parchment); border-color: var(--border); }
+.reco-item-open  { background: var(--parchment); border-color: var(--border-strong) !important; }
+
+.reco-item-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.reco-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-soft);
+  flex-shrink: 0;
+}
+
+.reco-body   { flex: 1; min-width: 0; }
+.reco-top    { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.reco-title  { font-family: var(--sans); font-size: 14px; font-weight: 600; color: var(--ink); }
+.reco-desc   { font-size: 13px; color: var(--ink-muted); line-height: 1.55; }
+
+.reco-arrow-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  border: 1px solid var(--border-strong);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-muted);
+  flex-shrink: 0;
+  transition: all 0.18s;
+}
+
+.reco-item:hover .reco-arrow-btn,
+.reco-arrow-btn.open {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+/* ── Expanded detail panel ── */
+.reco-detail {
+  padding: 0 14px 14px 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.reco-detail-section { display: flex; flex-direction: column; gap: 8px; }
+
+.reco-detail-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+}
+
+.reco-steps { display: flex; flex-direction: column; gap: 6px; }
+
+.reco-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.reco-step-num {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--accent-light);
+  color: var(--accent);
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.reco-detail-text {
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.reco-detail-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.reco-detail-note {
+  font-size: 11px;
+  color: var(--ink-muted);
+  font-style: italic;
+}

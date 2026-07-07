@@ -1,0 +1,10 @@
+.plotly-wrap { padding: 20px; overflow: hidden; }
+
+.plotly-loader {
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plotly-wrap .js-plotly-plot { border-radius: var(--radius-md); }
